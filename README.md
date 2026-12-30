@@ -46,7 +46,7 @@ The models are evaluated using MAE, RMSE, and R². Model selection is based on v
    pip install -r requirements.txt
    ```
 
-3. Open `Student_Project_With_Text.ipynb` in Google Colab or Jupyter Notebook.
+3. Open `Student_Project.ipynb` in Google Colab or Jupyter Notebook.
 4. Run the notebook from the first cell to the last cell.
 
 The notebook reads `student-por.csv` from this repository using the following public raw-file URL:
@@ -61,7 +61,7 @@ Make sure the repository is public and the CSV file remains at that path so the 
 
 ```text
 Data-science-project/
-├── Student_Project_With_Text.ipynb
+├── Student_Project.ipynb
 ├── student-por.csv
 ├── README.md
 └── requirements.txt
